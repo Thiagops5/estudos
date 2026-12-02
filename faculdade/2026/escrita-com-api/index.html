@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trabalho de consumo de API Falsa</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <h1> 🍏Meu mural de Posts </h1>   <!-- era para ser uma goiaba mas não existe emoji de goiaba kkkkkkk -->
+  
+  <p id="loading" style="display: none; color: blue; font-weight: bold;">⏳ Carregando operação...</p>
+  <p id="error-msg" style="display: none; color: red; font-weight: bold;"></p>
+
+  <form id="formulario">
+    <div class="campo">
+      <label for="titulo">Título do Post:</label>
+      <input type="text" id="titulo" placeholder="Digite o título" required>
+    </div>
+    <br>
+    <div class="campo">
+      <label for="corpo">Corpo do Post:</label>
+      <textarea id="corpo" placeholder="Escreva o conteúdo" required></textarea>
+    </div>
+    <br>
+    <button type="submit" id="btn-submit">Enviar Post</button>
+  </form>
+
+  <hr>
+
+  <h2>Primeiros 5 Posts</h2>
+  <div id="posts-container"></div>
+  
+  <script src="script.js"></script>
+</body>
+</html>

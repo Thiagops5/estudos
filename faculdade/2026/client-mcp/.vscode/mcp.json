@@ -1,0 +1,12 @@
+{
+	"servers": {
+		"my-mcp-server-8980fbb1": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"${workspaceFolder}/../mcp-server/server.js"
+			]
+		}
+	},
+	"inputs": []
+}

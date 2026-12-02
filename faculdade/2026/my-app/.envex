@@ -1,0 +1,5 @@
+# Porta do servidor HTTP (usada em src/config.ts)
+PORT=8080
+
+# Ambiente da aplicação (development | production)
+NODE_ENV=development

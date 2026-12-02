@@ -1,0 +1,102 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #f5eedc;
+    --foreground: #1a1a1a;
+    --card-bg: #1c3d5a;
+    --card-text: #ffffff;
+}
+
+body {
+    font-family: 'PT Sans', sans-serif;
+    background-color: var(--background);
+    color: var(--foreground);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.cabecalho {
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+.cabecalho h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cabecalho p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.imagens {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 10px;
+}
+
+@media (max-width: 1024px) {
+    .imagens {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card {
+    background-color: var(--card-bg);
+    color: var(--card-text);
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.card figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.card figcaption {
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    margin-top: auto;
+    padding: 2rem;
+    background-color: #e6dfcc;
+}
+
+footer a {
+    color: var(--card-bg);
+    font-weight: bold;
+}

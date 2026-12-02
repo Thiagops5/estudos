@@ -1,0 +1,5 @@
+# Porta do servidor Express
+PORT=3000
+
+# URL base do json-server
+API_URL="http://localhost:3001"

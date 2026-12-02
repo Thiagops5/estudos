@@ -1,0 +1,31 @@
+# Configurações locais do editor na raiz (mantém client-mcp/.vscode/mcp.json)
+/.vscode/
+
+# Dependências
+node_modules/
+
+# Builds e caches
+.next/
+dist/
+build/
+out/
+.turbo/
+.cache/
+generated/
+
+# Variáveis de ambiente (mantém .envex)
+.env
+.env.local
+.env.*.local
+!.envex
+
+# Bancos locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs e SO
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+{
+  "pessoas": [
+    {
+      "id": "2",
+      "nome": "thiaguinho",
+      "idade": "19",
+      "email": "thiagodesenvedordosite@gmail.com"
+    },
+    {
+      "nome": "lidia",
+      "idade": "34",
+      "email": "lidiapacheco@gmail.com",
+      "id": "NAkPltHUQ0k"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

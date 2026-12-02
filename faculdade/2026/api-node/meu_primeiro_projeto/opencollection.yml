@@ -1,0 +1,10 @@
+opencollection: 1.0.0
+
+info:
+  name: meu_primeiro_projeto
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

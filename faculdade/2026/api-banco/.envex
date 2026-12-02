@@ -1,0 +1,2 @@
+# URL de conexão com o banco PostgreSQL (usada pelo Prisma em prisma.config.ts)
+DATABASE_URL="postgresql://aluno:aluno123@localhost:5432/escola?schema=public"

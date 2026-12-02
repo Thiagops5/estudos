@@ -1,0 +1,42 @@
+ /* Reset básico*/
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    background-color: #fff;
+    padding: 20px;
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  /* Container flexível que se adapta ao tamanho da tela */
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* Estilo dos cards */
+  .card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    padding: 20px;
+  }
+
+  .card h2 {
+    color: #0077cc;
+    margin-bottom: 15px;
+  }
+
+  .card p {
+    color: #555;
+    line-height: 1.6;
+  }

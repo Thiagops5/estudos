@@ -1,0 +1,23 @@
+{
+  "pessoa": [
+    {
+      "id": "1",
+      "nome": "Thiago",
+      "idade": 19,
+      "email": "thiago@example.com"
+    },
+    {
+      "id": "2",
+      "nome": "Thiagops",
+      "idade": 20,
+      "email": "thiagoooo@example.com"
+    },
+    {
+      "nome": "Thiago",
+      "idade": "18",
+      "email": "thiago80507@edu.unipar.br",
+      "id": "kuie4koE7QA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
