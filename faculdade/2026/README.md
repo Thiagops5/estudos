@@ -9,7 +9,6 @@ Repositório com todos os projetos, exercícios e trabalhos práticos desenvolvi
 | **27/04/2026** | [`api-banco`](./api-banco/README.md) | Setup de projeto Node.js + TypeScript + Prisma ORM v7 (PostgreSQL) | [`.envex`](./api-banco/.envex) |
 | **27/04/2026** | [`my-app`](./my-app/README.md) | Template Node.js + TypeScript com Jest, Supertest, Husky, Commitlint, Docker e CI | [`.envex`](./my-app/.envex) |
 | **04/05/2026** | [`api-blog`](./api-blog/README.md) | API REST com Express, TypeScript, Prisma ORM v7 (MariaDB/MySQL) e Migrations | [`.envex`](./api-blog/.envex) |
-| **16/05/2026** | [`Lesson`](./Lesson/README.md) | Landing Page responsiva em HTML, CSS (Dark Mode / Glassmorphism) e JS | — |
 | **08/06/2026** | [`api-cache`](./api-cache/README.md) | Cache-Aside com Redis + Docker em API Express consumindo Rick and Morty API | — |
 | **03/08/2026** | [`projeto-js`](./projeto-js/README.md) | Inicialização de projeto Node.js (CommonJS, `package.json` e Nodemon) | — |
 | **10/08/2026** | [`api-node`](./api-node/README.md) | Primeira API Express (`GET`, `POST`, `req.query`, `req.body`, Bruno e introdução a middlewares) | — |

@@ -13,6 +13,7 @@ Projetos, exercícios e trabalhos práticos desenvolvidos ao longo de **2025** (
 | **25/08/2025** | [`atividade-de-pc-lingC`](./atividade-de-pc-lingC/README.md) | Linguagem C — Laços de repetição (`for`) |
 | **02/09/2025** | [`Entendendo_algoritimos_C`](./Entendendo_algoritimos_C/README.md) | Linguagem C — Coleção de 10 algoritmos de Programação de Computadores |
 | **27/10/2025** | [`trab27102025`](./trab27102025/README.md) | Linguagem C — Trabalho prático sobre vetores (arrays) |
+| **05/11/2025** | [`rick-morth`](./rick-morth/README.md) | Primeira conexão com API pública (Rick and Morty) — busca, paginação e tela de detalhes em Vanilla JS |
 
 ---
 [← Voltar para o README geral de Estudos](../../README.md)

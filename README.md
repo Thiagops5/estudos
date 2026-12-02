@@ -10,8 +10,8 @@ Cada ano possui um índice próprio com todas as aulas em ordem cronológica e u
 
 | Ano | Índice | Principais Tecnologias | Projetos |
 | :---: | :--- | :--- | :---: |
-| **2025** | [📂 `faculdade/2025`](./faculdade/2025/README.md) | HTML5, CSS3, JavaScript e Linguagem C (Lógica, Loops e Vetores) | 7 aulas |
-| **2026** | [📂 `faculdade/2026`](./faculdade/2026/README.md) | Node.js, Express, TypeScript, Prisma, Sequelize, MongoDB, Redis, Docker, React 19, Next.js 16, Tailwind v4, JWT e MCP | 24 aulas |
+| **2025** | [📂 `faculdade/2025`](./faculdade/2025/README.md) | HTML5, CSS3, JavaScript (Fetch API) e Linguagem C (Lógica, Loops e Vetores) | 8 aulas |
+| **2026** | [📂 `faculdade/2026`](./faculdade/2026/README.md) | Node.js, Express, TypeScript, Prisma, Sequelize, MongoDB, Redis, Docker, React 19, Next.js 16, Tailwind v4, JWT e MCP | 23 aulas |
 
 ---
 
@@ -45,8 +45,8 @@ Trabalhos mais robustos que possuem repositório próprio:
 ```text
 estudos/
 ├── faculdade/
-│   ├── 2025/          # 7 aulas de HTML, CSS, JS e Linguagem C
-│   └── 2026/          # 24 aulas de Node, Express, Prisma, Redis, MongoDB, React, Next.js e MCP
+│   ├── 2025/          # 8 aulas de HTML, CSS, JS (API) e Linguagem C
+│   └── 2026/          # 23 aulas de Node, Express, Prisma, Redis, MongoDB, React, Next.js e MCP
 ├── HTML/              # Revisão de fundamentos HTML
 ├── Css/               # Revisão de fundamentos CSS
 ├── js/                # Práticas de JavaScript

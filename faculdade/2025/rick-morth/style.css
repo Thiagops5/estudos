@@ -1,0 +1,155 @@
+body {
+    background-color: #272B33;
+    color: #F5F5F5;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #9E9E9E;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap; /* Permite quebrar a linha */
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: #3C3E44;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 280px;
+    transition: transform 0.2s ease;
+}
+.card:hover {
+    cursor: pointer; /* Indica que o card é clicável */
+    transform: scale(1.03);
+    opacity: 0.8;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card-info {
+    padding: 15px;
+}
+
+/* --- ESTILOS ADICIONADOS --- */
+
+/* Classe utilitária para ocultar/exibir */
+.hidden {
+    display: none;
+}
+
+/* Estilos da Busca */
+.busca {
+    text-align: center;
+    margin: 20px 0;
+}
+#busca-input {
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+}
+#busca-btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #555;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-left: 5px;
+}
+#busca-btn:hover {
+    background-color: #777;
+}
+
+/* Estilos da Paginação */
+.paginacao {
+    text-align: center;
+    margin: 30px 0;
+}
+.paginacao button {
+    padding: 10px 20px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #3C3E44;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+}
+.paginacao button:hover:not(:disabled) {
+    background-color: #555;
+}
+.paginacao button:disabled {
+    background-color: #272B33;
+    color: #555;
+    cursor: not-allowed;
+}
+
+/* --- ESTILOS DA TELA DE DETALHES --- */
+
+.card-detalhe {
+    background-color: #3C3E44;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex; /* Imagem e texto lado a lado */
+    max-width: 650px; /* Largura máxima do card de detalhe */
+    margin: 20px auto; /* Centraliza */
+}
+.card-detalhe img {
+    width: 50%;
+    object-fit: cover;
+}
+.card-info-detalhe {
+    padding: 20px;
+    width: 50%;
+    box-sizing: border-box; 
+}
+.card-info-detalhe h3 {
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+.card-info-detalhe p {
+    font-size: 1.1rem;
+}
+.card-info-detalhe p strong {
+    color: #9E9E9E;
+}
+
+/* Botão de Voltar */
+.back-button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 1.1rem;
+    background-color: #555;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.back-button:hover {
+    background-color: #777;
+}
+
+/* Ajuste para telas menores (celular) */
+@media (max-width: 680px) {
+    .card-detalhe {
+        flex-direction: column; /* Empilha imagem e texto */
+        max-width: 300px;
+    }
+    .card-detalhe img,
+    .card-info-detalhe {
+        width: 100%; /* Ocupa largura total quando empilhado */
+    }
+}
