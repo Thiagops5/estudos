@@ -25,7 +25,7 @@ Práticas e revisões fora da sala de aula para consolidar a base de desenvolvim
 | 🎨 **CSS3** | [📂 `Css/`](./Css/README.md) | Anatomia do CSS, seletores, cálculo de especificidade, cascata, combinadores (` `, `>`, `+`, `~`) e herança | 3 aulas |
 | ⚡ **JavaScript** | [📂 `js/`](./js/README.md) | Variáveis (`var`/`let`/`const`), tipagem dinâmica, template literals, conversão/coerção, operadores, *Falsy/Truthy*, condicionais, Clean Code, `try/catch` e funções (*arrow*, *callbacks*, JSDoc) | 15 aulas |
 | 🧭 **Caminhos Web** | [`aula-caminhos/`](./aula-caminhos) | Navegação e caminhos relativos/absolutos entre arquivos HTML | Prática |
-| 🛠️ **Mini Projetos** | [`Projetos/`](./Projetos) | Mini projetos práticos de revisão | 1 projeto |
+| 🛠️ **Mini Projetos** | [`Projetos/`](./Projetos) | [💱 Conversor de Moedas (`01projeto-convert`)](./Projetos/01projeto-convert/README.md) e revisão HTML | 2 projetos |
 | 📊 **Excel** | [`exel/`](./exel) | Materiais e planilhas do curso de Excel Intermediário (SENAR) | 3 kits |
 
 ---
@@ -51,7 +51,7 @@ estudos/
 ├── Css/                   # 3 aulas de anatomia, especificidade e combinadores CSS3 (+ README.md)
 ├── js/                    # 15 aulas de fundamentos de JavaScript, funções e Clean Code (+ README.md)
 ├── aula-caminhos/         # Prática de caminhos relativos e links
-├── Projetos/              # Mini projetos de revisão
+├── Projetos/              # Mini projetos práticos (Conversor de Moedas + revisão HTML)
 ├── exel/                  # Excel Intermediário (SENAR)
 ├── .gitignore
 └── README.md
