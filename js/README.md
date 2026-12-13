@@ -1,6 +1,6 @@
 # ⚡ JavaScript — Fundamentos da Linguagem
 
-Repositório de estudos práticos focados nos fundamentos do **JavaScript**, cobrindo variáveis, tipagem dinâmica, conversões, operadores, estruturas de controle, boas práticas de Clean Code e tratamento de erros.
+Repositório de estudos práticos focados nos fundamentos do **JavaScript**, cobrindo variáveis, tipagem dinâmica, conversões, operadores, estruturas de controle, funções (tradicionais, anônimas, arrow functions, callbacks e JSDoc), boas práticas de Clean Code e tratamento de erros.
 
 ---
 
@@ -18,6 +18,11 @@ Repositório de estudos práticos focados nos fundamentos do **JavaScript**, cob
 | **08** | [`008-falsy-truthy.js`](./008-falsy-truthy.js) | Falsy e Truthy | Valores avaliados como falsos (`false`, `0`, `-0`, `""`, `null`, `undefined`, `NaN`) e verdadeiros (`true`, `1`, strings não vazias, `{}`, `[]`) |
 | **09** | [`009-if-else.js`](./009-if-else.js) | Condicionais e Clean Code | `if`, `else`, `else if`, `switch / case`, cuidado com `if` sem chaves e boas práticas de refatoração (*Early Return*, funções auxiliares e *Lookup Tables*) |
 | **10** | [`00010-try.js`](./00010-try.js) | Tratamento de Erros | Captura e tratamento controlado de exceções em tempo de execução com `try / catch` |
+| **11** | [`00011-funções.js`](./00011-fun%C3%A7%C3%B5es.js) | Funções em JavaScript | Declaração de funções, `return`, parâmetros vs. argumentos, valores padrão, *hoisting* e escopo de funções aninhadas |
+| **12** | [`00012-documentacao.js`](./00012-documentacao.js) | Documentação com JSDoc | Comentários de documentação (`/** */`), tags `@param` e `@returns` para descrever parâmetros e retornos |
+| **13** | [`00013-funcaoAnonima.js`](./00013-funcaoAnonima.js) | Funções Anônimas | Funções sem nome atribuídas a variáveis/constantes e passagem de parâmetros |
+| **14** | [`00014-arrowFunction.js`](./00014-arrowFunction.js) | Arrow Functions | Sintaxe curta (`=>`), diferença de escopo do `this` e simplificação para parâmetro único e retorno em uma linha |
+| **15** | [`00015-callBackFunction.js`](./00015-callBackFunction.js) | Callback Functions | Passagem de funções como argumento para execução após tarefas, usando função nomeada, anônima e *arrow function* |
 
 ---
 

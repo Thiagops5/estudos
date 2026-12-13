@@ -23,7 +23,7 @@ Práticas e revisões fora da sala de aula para consolidar a base de desenvolvim
 | :--- | :--- | :--- | :---: |
 | 🌐 **HTML5** | [📂 `HTML/`](./HTML/README.md) | Listas, exibição de códigos, links/âncoras, imagens, SEO e estruturação semântica (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`) | 6 aulas |
 | 🎨 **CSS3** | [📂 `Css/`](./Css/README.md) | Anatomia do CSS, seletores, cálculo de especificidade, cascata, combinadores (` `, `>`, `+`, `~`) e herança | 3 aulas |
-| ⚡ **JavaScript** | [📂 `js/`](./js/README.md) | Variáveis (`var`/`let`/`const`), tipagem dinâmica, template literals, conversão/coerção, operadores, *Falsy/Truthy*, condicionais, Clean Code e `try/catch` | 10 aulas |
+| ⚡ **JavaScript** | [📂 `js/`](./js/README.md) | Variáveis (`var`/`let`/`const`), tipagem dinâmica, template literals, conversão/coerção, operadores, *Falsy/Truthy*, condicionais, Clean Code, `try/catch` e funções (*arrow*, *callbacks*, JSDoc) | 15 aulas |
 | 🧭 **Caminhos Web** | [`aula-caminhos/`](./aula-caminhos) | Navegação e caminhos relativos/absolutos entre arquivos HTML | Prática |
 | 🛠️ **Mini Projetos** | [`Projetos/`](./Projetos) | Mini projetos práticos de revisão | 1 projeto |
 | 📊 **Excel** | [`exel/`](./exel) | Materiais e planilhas do curso de Excel Intermediário (SENAR) | 3 kits |
@@ -49,7 +49,7 @@ estudos/
 │   └── 2026/              # 23 aulas de Node, Express, Prisma, Redis, MongoDB, React, Next.js e MCP
 ├── HTML/                  # 6 aulas de fundamentos e semântica HTML5 (+ README.md)
 ├── Css/                   # 3 aulas de anatomia, especificidade e combinadores CSS3 (+ README.md)
-├── js/                    # 10 aulas de fundamentos de JavaScript e Clean Code (+ README.md)
+├── js/                    # 15 aulas de fundamentos de JavaScript, funções e Clean Code (+ README.md)
 ├── aula-caminhos/         # Prática de caminhos relativos e links
 ├── Projetos/              # Mini projetos de revisão
 ├── exel/                  # Excel Intermediário (SENAR)
