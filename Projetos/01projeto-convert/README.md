@@ -53,6 +53,11 @@ Projeto prático de conversão de moedas (**Dólar Americano**, **Euro** e **Lib
 - **`formatCurrencyBRL(value)`**
   - Converte o valor com `Number(value)` e aplica `.toLocaleString("pt-BR", { style: "currency", currency: "BRL" })` para retornar o formato monetário brasileiro.
 
+### 5. Diferença entre `onsubmit` e `addEventListener`
+
+- **`form.onsubmit = ...`**: atribui apenas **uma** função ao evento. Se outra for definida depois no código, ela **sobrescreve** a anterior.
+- **`elemento.addEventListener("evento", ...)`**: permite **adicionar várias** funções ao mesmo evento sem apagar as anteriores, sendo a forma mais recomendada em projetos maiores.
+
 ---
 
 ## 🚀 Como Executar

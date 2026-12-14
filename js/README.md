@@ -1,28 +1,44 @@
-# ⚡ JavaScript — Fundamentos da Linguagem
+# ⚡ JavaScript — Estudos por Módulos
 
-Repositório de estudos práticos focados nos fundamentos do **JavaScript**, cobrindo variáveis, tipagem dinâmica, conversões, operadores, estruturas de controle, funções (tradicionais, anônimas, arrow functions, callbacks e JSDoc), boas práticas de Clean Code e tratamento de erros.
+Repositório de estudos práticos de **JavaScript**, organizado em **módulos progressivos** conforme a evolução na linguagem.
 
 ---
 
-## 📋 Índice de Aulas
+## 📦 Módulo 01 — Fundamentos da Linguagem ([`modulo-01/`](./modulo-01))
+
+Base da linguagem: variáveis, tipagem dinâmica, conversões, operadores, estruturas de controle, funções, boas práticas de Clean Code e tratamento de erros.
 
 | # | Arquivo | Tema Principal | Conceitos Abordados |
 | :-: | :--- | :--- | :--- |
-| **01** | [`001.js`](./001.js) | Variáveis e Escopo | `var`, `let` e `const`, escopo de bloco, *hoisting*, *case sensitivity* e convenção `camelCase` |
-| **02** | [`002-tipos-dados.js`](./002-tipos-dados.js) | Tipos de Dados | Tipagem dinâmica, tipos primitivos (`string`, `number`, `boolean`, `null`, `undefined`), `typeof`, aspas e nota técnica comparando tipagem no JS vs. PostgreSQL/Sequelize/NestJS |
-| **03** | [`003-tamplate-literals.js`](./003-tamplate-literals.js) | Template Literals | Concatenação com `+` vs. interpolação de strings com crases (`` `${variavel}` ``) e múltiplos parâmetros no `console.log` |
-| **04** | [`004-conversao-coercao.js`](./004-conversao-coercao.js) | Conversão e Coerção | Conversão explícita (`Number()`, `String()`, `.toString()`, `Boolean()`) vs. coerção implícita de tipos pelo motor JS |
-| **05** | [`005-igual-diferente.js`](./005-igual-diferente.js) | Operadores de Comparação | Igualdade/desigualdade abstrata (`==`, `!=`) vs. igualdade/desigualdade estrita (`===`, `!==`) |
-| **06** | [`006-operadores-logicos.js`](./006-operadores-logicos.js) | Operadores Lógicos | Operadores `&&` (AND), `||` (OR), `!` (NOT) e combinação de expressões booleanas |
-| **07** | [`007-ternario.js`](./007-ternario.js) | Operador Ternário | Condicional inline em 3 etapas (`condicao ? verdadeiro : falso`) |
-| **08** | [`008-falsy-truthy.js`](./008-falsy-truthy.js) | Falsy e Truthy | Valores avaliados como falsos (`false`, `0`, `-0`, `""`, `null`, `undefined`, `NaN`) e verdadeiros (`true`, `1`, strings não vazias, `{}`, `[]`) |
-| **09** | [`009-if-else.js`](./009-if-else.js) | Condicionais e Clean Code | `if`, `else`, `else if`, `switch / case`, cuidado com `if` sem chaves e boas práticas de refatoração (*Early Return*, funções auxiliares e *Lookup Tables*) |
-| **10** | [`00010-try.js`](./00010-try.js) | Tratamento de Erros | Captura e tratamento controlado de exceções em tempo de execução com `try / catch` |
-| **11** | [`00011-funções.js`](./00011-fun%C3%A7%C3%B5es.js) | Funções em JavaScript | Declaração de funções, `return`, parâmetros vs. argumentos, valores padrão, *hoisting* e escopo de funções aninhadas |
-| **12** | [`00012-documentacao.js`](./00012-documentacao.js) | Documentação com JSDoc | Comentários de documentação (`/** */`), tags `@param` e `@returns` para descrever parâmetros e retornos |
-| **13** | [`00013-funcaoAnonima.js`](./00013-funcaoAnonima.js) | Funções Anônimas | Funções sem nome atribuídas a variáveis/constantes e passagem de parâmetros |
-| **14** | [`00014-arrowFunction.js`](./00014-arrowFunction.js) | Arrow Functions | Sintaxe curta (`=>`), diferença de escopo do `this` e simplificação para parâmetro único e retorno em uma linha |
-| **15** | [`00015-callBackFunction.js`](./00015-callBackFunction.js) | Callback Functions | Passagem de funções como argumento para execução após tarefas, usando função nomeada, anônima e *arrow function* |
+| **01** | [`001.js`](./modulo-01/001.js) | Variáveis e Escopo | `var`, `let` e `const`, escopo de bloco, *hoisting*, *case sensitivity* e convenção `camelCase` |
+| **02** | [`002-tipos-dados.js`](./modulo-01/002-tipos-dados.js) | Tipos de Dados | Tipagem dinâmica, tipos primitivos (`string`, `number`, `boolean`, `null`, `undefined`), `typeof`, aspas e nota técnica comparando tipagem no JS vs. PostgreSQL/Sequelize/NestJS |
+| **03** | [`003-tamplate-literals.js`](./modulo-01/003-tamplate-literals.js) | Template Literals | Concatenação com `+` vs. interpolação de strings com crases (`` `${variavel}` ``) e múltiplos parâmetros no `console.log` |
+| **04** | [`004-conversao-coercao.js`](./modulo-01/004-conversao-coercao.js) | Conversão e Coerção | Conversão explícita (`Number()`, `String()`, `.toString()`, `Boolean()`) vs. coerção implícita de tipos pelo motor JS |
+| **05** | [`005-igual-diferente.js`](./modulo-01/005-igual-diferente.js) | Operadores de Comparação | Igualdade/desigualdade abstrata (`==`, `!=`) vs. igualdade/desigualdade estrita (`===`, `!==`) |
+| **06** | [`006-operadores-logicos.js`](./modulo-01/006-operadores-logicos.js) | Operadores Lógicos | Operadores `&&` (AND), `||` (OR), `!` (NOT) e combinação de expressões booleanas |
+| **07** | [`007-ternario.js`](./modulo-01/007-ternario.js) | Operador Ternário | Condicional inline em 3 etapas (`condicao ? verdadeiro : falso`) |
+| **08** | [`008-falsy-truthy.js`](./modulo-01/008-falsy-truthy.js) | Falsy e Truthy | Valores avaliados como falsos (`false`, `0`, `-0`, `""`, `null`, `undefined`, `NaN`) e verdadeiros (`true`, `1`, strings não vazias, `{}`, `[]`) |
+| **09** | [`009-if-else.js`](./modulo-01/009-if-else.js) | Condicionais e Clean Code | `if`, `else`, `else if`, `switch / case`, cuidado com `if` sem chaves e boas práticas de refatoração (*Early Return*, funções auxiliares e *Lookup Tables*) |
+| **10** | [`00010-try.js`](./modulo-01/00010-try.js) | Tratamento de Erros | Captura e tratamento controlado de exceções em tempo de execução com `try / catch` |
+| **11** | [`00011-funções.js`](./modulo-01/00011-fun%C3%A7%C3%B5es.js) | Funções em JavaScript | Declaração de funções, `return`, parâmetros vs. argumentos, valores padrão, *hoisting* e escopo de funções aninhadas |
+| **12** | [`00012-documentacao.js`](./modulo-01/00012-documentacao.js) | Documentação com JSDoc | Comentários de documentação (`/** */`), tags `@param` e `@returns` para descrever parâmetros e retornos |
+| **13** | [`00013-funcaoAnonima.js`](./modulo-01/00013-funcaoAnonima.js) | Funções Anônimas | Funções sem nome atribuídas a variáveis/constantes e passagem de parâmetros |
+| **14** | [`00014-arrowFunction.js`](./modulo-01/00014-arrowFunction.js) | Arrow Functions | Sintaxe curta (`=>`), diferença de escopo do `this` e simplificação para parâmetro único e retorno em uma linha |
+| **15** | [`00015-callBackFunction.js`](./modulo-01/00015-callBackFunction.js) | Callback Functions | Passagem de funções como argumento para execução após tarefas, usando função nomeada, anônima e *arrow function* |
+
+---
+
+## 📦 Módulo 02 — Objetos, Operadores Modernos, arrays, loops, e Datas ([`modulo-02/`](./modulo-02))
+
+Manipulação de objetos, propriedades aninhadas, métodos, acesso seguro e operadores modernos de JavaScript.
+
+| # | Arquivo | Tema Principal | Conceitos Abordados |
+| :-: | :--- | :--- | :--- |
+| **01** | [`001-objetos.js`](./modulo-02/001-objetos.js) | Objetos e Propriedades | Diferença entre entidade (banco) e objeto (JS), criação de objetos, propriedades aninhadas, métodos, notação de ponto e colchetes, e convenções (`camelCase`, `snake_case`, `kebab-case`) |
+| **02** | [`002-acessandoObjeto.js`](./modulo-02/002-acessandoObjeto.js) | Acesso com `this` | Como acessar propriedades do próprio objeto dentro de um método usando o nome do objeto ou `this` (e por que `this` não funciona em *arrow functions*) |
+| **03** | [`003-atualizandoobj.js`](./modulo-02/003-atualizandoobj.js) | Atualizando Objetos | Alteração de valores de propriedades existentes via notação de ponto e notação de colchetes |
+| **04** | [`004-optionalChaining.js`](./modulo-02/004-optionalChaining.js) | Optional Chaining (`?.`) | Acesso seguro a propriedades aninhadas e métodos opcionais sem quebrar o código quando algum nível for `undefined` ou `null` |
+| **05** | [`005-operadorCoalesNull.js`](./modulo-02/005-operadorCoalesNull.js) | Nullish Coalescing (`??`) | Definição de valor padrão apenas quando o lado esquerdo for `null` ou `undefined` (não ativa para `NaN`, `false`, `0` ou `""`) |
 
 ---
 
@@ -37,10 +53,10 @@ Repositório de estudos práticos focados nos fundamentos do **JavaScript**, cob
 
 ## 🚀 Como Executar
 
-Certifique-se de ter o [Node.js](https://nodejs.org/) instalado e execute qualquer arquivo pelo terminal a partir da raiz do repositório ou da pasta `js/`:
+Certifique-se de ter o [Node.js](https://nodejs.org/) instalado e execute qualquer arquivo pelo terminal a partir da raiz do repositório:
 
 ```bash
-node js/001.js
+node js/modulo-01/001.js
 ```
 
 ---

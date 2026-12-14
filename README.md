@@ -23,7 +23,7 @@ Práticas e revisões fora da sala de aula para consolidar a base de desenvolvim
 | :--- | :--- | :--- | :---: |
 | 🌐 **HTML5** | [📂 `HTML/`](./HTML/README.md) | Listas, exibição de códigos, links/âncoras, imagens, SEO e estruturação semântica (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`) | 6 aulas |
 | 🎨 **CSS3** | [📂 `Css/`](./Css/README.md) | Anatomia do CSS, seletores, cálculo de especificidade, cascata, combinadores (` `, `>`, `+`, `~`) e herança | 3 aulas |
-| ⚡ **JavaScript** | [📂 `js/`](./js/README.md) | Variáveis (`var`/`let`/`const`), tipagem dinâmica, template literals, conversão/coerção, operadores, *Falsy/Truthy*, condicionais, Clean Code, `try/catch` e funções (*arrow*, *callbacks*, JSDoc) | 15 aulas |
+| ⚡ **JavaScript** | [📂 `js/`](./js/README.md) | Variáveis, tipagem dinâmica, operadores, *Falsy/Truthy*, condicionais, Clean Code, `try/catch`, funções, objetos, `?.` e `??` | 20 aulas (2 módulos) |
 | 🧭 **Caminhos Web** | [`aula-caminhos/`](./aula-caminhos) | Navegação e caminhos relativos/absolutos entre arquivos HTML | Prática |
 | 🛠️ **Mini Projetos** | [`Projetos/`](./Projetos) | [💱 Conversor de Moedas (`01projeto-convert`)](./Projetos/01projeto-convert/README.md) e revisão HTML | 2 projetos |
 | 📊 **Excel** | [`exel/`](./exel) | Materiais e planilhas do curso de Excel Intermediário (SENAR) | 3 kits |
@@ -49,7 +49,9 @@ estudos/
 │   └── 2026/              # 23 aulas de Node, Express, Prisma, Redis, MongoDB, React, Next.js e MCP
 ├── HTML/                  # 6 aulas de fundamentos e semântica HTML5 (+ README.md)
 ├── Css/                   # 3 aulas de anatomia, especificidade e combinadores CSS3 (+ README.md)
-├── js/                    # 15 aulas de fundamentos de JavaScript, funções e Clean Code (+ README.md)
+├── js/
+│   ├── modulo-01/         # 15 aulas de fundamentos de JavaScript, funções e Clean Code
+│   └── modulo-02/         # 5 aulas de objetos, this, optional chaining (?.) e nullish coalescing (??) (+ README.md)
 ├── aula-caminhos/         # Prática de caminhos relativos e links
 ├── Projetos/              # Mini projetos práticos (Conversor de Moedas + revisão HTML)
 ├── exel/                  # Excel Intermediário (SENAR)
@@ -63,4 +65,4 @@ estudos/
 
 - Projetos Node/React/Next não versionam `node_modules/` — basta rodar `npm install` dentro da pasta da aula desejada.
 - Projetos que utilizam variáveis de ambiente possuem um arquivo `.envex` (copie para `.env` antes de executar).
-- Os scripts da pasta `js/` podem ser executados diretamente com `node js/<arquivo>.js`.
+- Os scripts da pasta `js/` podem ser executados diretamente com `node js/modulo-01/<arquivo>.js`.
