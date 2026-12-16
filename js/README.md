@@ -39,6 +39,7 @@ Manipulação de objetos, propriedades aninhadas, métodos, acesso seguro e oper
 | **03** | [`003-atualizandoobj.js`](./modulo-02/003-atualizandoobj.js) | Atualizando Objetos | Alteração de valores de propriedades existentes via notação de ponto e notação de colchetes |
 | **04** | [`004-optionalChaining.js`](./modulo-02/004-optionalChaining.js) | Optional Chaining (`?.`) | Acesso seguro a propriedades aninhadas e métodos opcionais sem quebrar o código quando algum nível for `undefined` ou `null` |
 | **05** | [`005-operadorCoalesNull.js`](./modulo-02/005-operadorCoalesNull.js) | Nullish Coalescing (`??`) | Definição de valor padrão apenas quando o lado esquerdo for `null` ou `undefined` (não ativa para `NaN`, `false`, `0` ou `""`) |
+| **06** | [`006-strings.js`](./modulo-02/006-strings.js) | Métodos de String | `toUpperCase()`, `toLocaleLowerCase()`, `length`, `replace()`, `slice()`, `trim()`, `padStart()`, `padEnd()`, `split()` e `join()` (com boas práticas para e-mail, senha e mascaramento) |
 
 ---
 
