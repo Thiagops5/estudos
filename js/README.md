@@ -40,6 +40,12 @@ Manipulação de objetos, propriedades aninhadas, métodos, acesso seguro e oper
 | **04** | [`004-optionalChaining.js`](./modulo-02/004-optionalChaining.js) | Optional Chaining (`?.`) | Acesso seguro a propriedades aninhadas e métodos opcionais sem quebrar o código quando algum nível for `undefined` ou `null` |
 | **05** | [`005-operadorCoalesNull.js`](./modulo-02/005-operadorCoalesNull.js) | Nullish Coalescing (`??`) | Definição de valor padrão apenas quando o lado esquerdo for `null` ou `undefined` (não ativa para `NaN`, `false`, `0` ou `""`) |
 | **06** | [`006-strings.js`](./modulo-02/006-strings.js) | Métodos de String | `toUpperCase()`, `toLocaleLowerCase()`, `length`, `replace()`, `slice()`, `trim()`, `padStart()`, `padEnd()`, `split()` e `join()` (com boas práticas para e-mail, senha e mascaramento) |
+| **07** | [`007-arrays.js`](./modulo-02/007-arrays.js) | Arrays (Listas) | Criação com `[]` e `new Array()`, acesso por índice e último item dinâmico (`length - 1`), `push()`, `unshift()`, `shift()`, `pop()` e verificação com `includes()` |
+| **08** | [`008-for.js`](./modulo-02/008-for.js) | Laços de Repetição (`for`) | `for` tradicional, `for...in` (chaves/índices em objetos e arrays), `for...of` (valores em iteráveis) e iteração de objetos com `Object.values()` |
+| **09** | [`009-break.js`](./modulo-02/009-break.js) | Controle de Fluxo (`break`) | Interrupção imediata de loops (`for`) e casos de `switch / case` usando `break` |
+| **10** | [`00010-continue.js`](./modulo-02/00010-continue.js) | Controle de Fluxo (`continue`) | Pular a iteração atual de um loop e seguir diretamente para a próxima repetição |
+| **11** | [`00011-data-hora.js`](./modulo-02/00011-data-hora.js) | Data e Hora (`Date`) | `new Date()`, timestamp (`getTime()`), diferença entre UTC no Node.js e horário local no navegador, `get*` / `set*`, formatação manual com `padStart()` e `toLocaleDateString()` / `toLocaleTimeString()` |
+| **12** | [`00012-tolocalestring.js`](./modulo-02/00012-tolocalestring.js) | Formatação com `toLocaleString()` | Formatação localizada de datas (`pt-BR`, `en-US`, `dateStyle`, `day`/`month`/`year`) e valores monetários (`style: "currency"`, `currency: "BRL"`) |
 
 ---
 

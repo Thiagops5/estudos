@@ -32,4 +32,4 @@
   execute("Salvando...", () => console.log("Função de callback com uma arrow function em uma linha"))
 
 
-  // Parte 1 da base de js concluida, vamos fazer um mini projeto e depois vamos para o intermediario
+  // fim do modulo 1, vá até os projetos no  01-projeto-convert para conferir o meu projeto pratico desse modulo

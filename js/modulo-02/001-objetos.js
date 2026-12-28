@@ -52,9 +52,6 @@ user["message"]() // Olá, thiago
 
 
 
-
-
-
-
-
 // podemos usar o postalCode que esse tipo de nomeação é chamado de camelCase, onde a primeira palavra é minuscula e as demais começam com maiuscula. ou usar postal_code que é chamado de snake_case, onde todas as palavras são minusculas e separadas por underline. ou ainda usar postal-code que é chamado de kebab-case, onde todas as palavras são minusculas e separadas por traço. a escolha do tipo de nomeação vai depender do contexto, mas o camelCase é o mais usado em JS.
+
+// Sempre que você vir {}, pense "é 1 pacote com propriedades nomeadas ou um dicionário"; sempre que vir [], pense "é uma lista de itens para percorrer com for...of, .map(), .filter() ou .reduce()". E quase sempre no Back-end e no Front-end eles trabalham juntos: um Array de Objetos ([ { ... }, { ... } ])!
