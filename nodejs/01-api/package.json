@@ -1,0 +1,14 @@
+{
+  "name": "01-api",
+  "version": "1.0.0",
+  "description": "Fundamentos nodejs - API REST",
+  "main": "./src/server.js",
+
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+
+  "author": "Thiago  Pacheco",
+  "license": "ISC"
+}
