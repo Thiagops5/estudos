@@ -23,7 +23,7 @@ Práticas e revisões fora da sala de aula para consolidar a base de desenvolvim
 | :--- | :--- | :--- | :---: |
 | 🌐 **HTML5** | [📂 `HTML/`](./HTML/README.md) | Listas, exibição de códigos, links/âncoras, imagens, SEO e estruturação semântica (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`) | 6 aulas |
 | 🎨 **CSS3** | [📂 `Css/`](./Css/README.md) | Anatomia do CSS, seletores, cálculo de especificidade, cascata, combinadores (` `, `>`, `+`, `~`) e herança | 3 aulas |
-| ⚡ **JavaScript** | [📂 `js/`](./js/README.md) | Variáveis, tipos, operadores, condicionais, Clean Code, `try/catch`, funções, objetos, `?.`, `??`, strings, arrays, loops (`for`), `Date` e `toLocaleString()` | 27 aulas (2 módulos) |
+| ⚡ **JavaScript** | [📂 `js/`](./js/README.md) | Fundamentos, funções, objetos, strings, arrays, loops, `Date`, ES6+ (`map`/`filter`/`reduce`), imutabilidade, módulos, Promises, `async/await` e `fetch` | 42 aulas (3 módulos) |
 | 🧭 **Caminhos Web** | [`aula-caminhos/`](./aula-caminhos) | Navegação e caminhos relativos/absolutos entre arquivos HTML | Prática |
 | 🛠️ **Mini Projetos** | [`Projetos/`](./Projetos) | [💱 Conversor de Moedas (`01projeto-convert`)](./Projetos/01projeto-convert/README.md) · [💸 Refund (`02-projeto-refound`)](./Projetos/02-projeto-refound/README.md) · revisão HTML | 3 projetos |
 | 📊 **Excel** | [`exel/`](./exel) | Materiais e planilhas do curso de Excel Intermediário (SENAR) | 3 kits |
@@ -51,7 +51,8 @@ estudos/
 ├── Css/                   # 3 aulas de anatomia, especificidade e combinadores CSS3 (+ README.md)
 ├── js/
 │   ├── modulo-01/         # 15 aulas de fundamentos de JavaScript, funções e Clean Code
-│   └── modulo-02/         # 12 aulas de objetos, strings, arrays, loops (for/break/continue), Date e toLocaleString() (+ README.md)
+│   ├── modulo-02/         # 12 aulas de objetos, strings, arrays, loops (for/break/continue), Date e toLocaleString()
+│   └── modulo-03/         # 15 aulas de ES6+ (map/filter/reduce), imutabilidade, módulos, Promises, async/await e fetch (+ README.md)
 ├── aula-caminhos/         # Prática de caminhos relativos e links
 ├── Projetos/              # Mini projetos práticos (Conversor de Moedas, Refund e revisão HTML)
 ├── exel/                  # Excel Intermediário (SENAR)

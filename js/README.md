@@ -49,6 +49,30 @@ Manipulação de objetos, propriedades aninhadas, métodos, acesso seguro e oper
 
 ---
 
+## 📦 Módulo 03 — JavaScript Moderno, Imutabilidade e Assincronismo ([`modulo-03/`](./modulo-03))
+
+Recursos modernos do ES6+, métodos funcionais de array, imutabilidade, módulos ES, Promises, `async/await` e consumo de API com `fetch` e `json-server`.
+
+| # | Arquivo / Pasta | Tema Principal | Conceitos Abordados |
+| :-: | :--- | :--- | :--- |
+| **01** | [`01-strict-mode.js`](./modulo-03/01-strict-mode.js) | Strict Mode | Uso de `"use strict"` para evitar variáveis globais acidentais e erros silenciosos |
+| **02** | [`02-desestruturacao.js`](./modulo-03/02-desestruturacao.js) | Desestruturação | Extração de valores de arrays e propriedades de objetos |
+| **03** | [`03-rest-params.js`](./modulo-03/03-rest-params.js) | Rest Parameters (`...`) | Agrupamento de múltiplos argumentos em um array dentro de funções |
+| **04** | [`04-spread.js`](./modulo-03/04-spread.js) | Spread Operator (`...`) | Espalhamento de arrays e objetos para cópia e composição |
+| **05** | [`05-metodoMap.js`](./modulo-03/05-metodoMap.js) | Método `.map()` | Transformação de cada item de um array retornando um novo array |
+| **06** | [`06-metodoFilter.js`](./modulo-03/06-metodoFilter.js) | Método `.filter()` | Filtragem de elementos com base em uma condição booleana |
+| **07** | [`07-metodoFind.js`](./modulo-03/07-metodoFind.js) | Método `.find()` | Busca do primeiro elemento que atende a uma condição |
+| **08** | [`08-metodos-every-some.js`](./modulo-03/08-metodos-every-some.js) | `.every()` e `.some()` | Verificação se todos ou pelo menos um elemento atendem a uma condição |
+| **09** | [`09-metodoReduce.js`](./modulo-03/09-metodoReduce.js) | Método `.reduce()` | Redução de um array a um único valor acumulado (ex: somas, agrupamentos) |
+| **10** | [`0010-imutabilidade.js`](./modulo-03/0010-imutabilidade.js) | Imutabilidade | Diferença entre referência e cópia com `{ ...obj }`, objetos aninhados (`book`/`updateBook`) e conexão com React |
+| **11** | [`0011-modulos-import.js`](./modulo-03/0011-modulos-import.js) | Módulos ES (`import`) | Importação `default`, *named imports* e `import * as` |
+| **12** | [`0012-modulos-export.js`](./modulo-03/0012-modulos-export.js) | Módulos ES (`export`) | Exportação `export default` e *named exports* |
+| **13** | [`0013-promise.js`](./modulo-03/0013-promise.js) | Promises | Criação e consumo de promessas assíncronas (`resolve`, `reject`, `.then()`, `.catch()`, `.finally()`) |
+| **14** | [`0014-async-await.js`](./modulo-03/0014-async-await.js) | `async` / `await` | Sintaxe assíncrona moderna com `try / catch` |
+| **15** | [`0015-api/`](./modulo-03/0015-api) | Consumo de API (`fetch`) | Requisições HTTP com `fetch` + `async/await` consumindo `json-server` (`server.json`, `index.html`, `main.js`) |
+
+---
+
 ## 🎯 Boas Práticas Registradas
 
 - **Prefira `const` e `let` em vez de `var`:** evita vazamento de escopo e comportamentos inesperados de *hoisting*.
