@@ -1,0 +1,14 @@
+{
+  "name": "03-projeto-node-ticket",
+  "version": "1.0.0",
+  "description": "API  de gerenciamento de tickets de suporte.",
+  "main": "src/server.js",
+    "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "Thiago Pacheco",
+  "license": "ISC"
+
+}
